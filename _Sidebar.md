@@ -1,4 +1,4 @@
-**Bottom Nav Menu**
+**Side Nav Menu**
 
 [Home](https://github.com/dockerty1033/hello-world/wiki)
 
